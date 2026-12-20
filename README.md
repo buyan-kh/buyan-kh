@@ -1,6 +1,6 @@
 # Buyan Khurelbaatar
 
-**[buyan-kh.github.io](https://buyan-kh.github.io/)** · [X](https://x.com/buyanlebron) · [buyan.khurel@gmail.com](mailto:buyan.khurel@gmail.com)
+**[About me](https://buyan-kh.github.io/)** · [X](https://x.com/buyanlebron) · [buyan.khurel@gmail.com](mailto:buyan.khurel@gmail.com)
 
 Founded [Neo Norma](https://neonorma.si/), where I build scientific tasks for AI agents and test how well they solve them.
 
